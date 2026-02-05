@@ -1,2 +1,4 @@
 adding txt in file2 from branch-1
  
+adding txt to file 2 form branch-2
+
